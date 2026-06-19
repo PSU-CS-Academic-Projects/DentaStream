@@ -128,117 +128,118 @@ npm run dev
 
 ---
 
+
 ## Screenshots
 
 ### Login Page
 > Unified login page for patients, doctors, and admins to access their respective portals.
 
-![Login Page](screenshots/login.png)
+![Login Page](https://i.imgur.com/tCkEwjE.png)
 
 ### Password Reset
 > Self-service password reset flow allowing users to securely recover their account access.
 
-![Password Reset](screenshots/password_reset.png)
+![Password Reset](https://i.imgur.com/dgLXLMB.png)
 
 ### Patient Portal — Dashboard
 > Patient home screen showing an overview of upcoming appointments, billing summaries, and quick navigation to key features.
 
-![Patient Dashboard](screenshots/patient_dashboard.png)
+![Patient Dashboard](https://i.imgur.com/27ceTKI.png)
 
 ### Patient Portal — Appointments
 > Patient view of all scheduled and past appointments, including status indicators and appointment details.
 
-![Patient Appointments](screenshots/patient_appointments.png)
+![Patient Appointments](https://i.imgur.com/eUXd5BP.png)
 
 ### Patient Portal — Request Appointment
 > Form where patients submit a new appointment request by selecting their preferred date, time, and dental concern.
 
-![Request Appointment](screenshots/patient_request_appointment.png)
+![Request Appointment](https://i.imgur.com/LDzH2C7.png)
 
 ### Patient Portal — Billings
 > Patient billing page listing all outstanding and paid billing statements with itemized details.
 
-![Patient Billings](screenshots/patient_billings.png)
+![Patient Billings](https://i.imgur.com/PaHoyeB.png)
 
 ### Patient Portal — Paying a Bill
 > The payment flow where a patient initiates payment for a selected billing statement.
 
-![Pay Bill](screenshots/patient_pay_bill.png)
+![Pay Bill](https://i.imgur.com/XTJAXO5.png)
 
 ### Patient Portal — QR Ph Payment
 > QR Ph-based payment screen where patients can scan a QR code to complete payment via their banking or e-wallet app.
 
-![QR Ph Payment](screenshots/patient_qr_payment.png)
+![QR Ph Payment](https://i.imgur.com/ioPZeHk.png)
 
 ### Patient Portal — Profile
 > Patient profile settings page for managing personal information and health details.
 
-![Patient Profile](screenshots/patient_profile.png)
+![Patient Profile](https://i.imgur.com/oVWx3OI.png)
 
 ### Patient Portal — Messaging
 > Messaging tab that redirects patients to Facebook Messenger for direct communication with the clinic.
 
-![Patient Messaging](screenshots/patient_messaging.png)
+![Patient Messaging](https://i.imgur.com/tbNT3ve.png)
 
 ### Doctor Portal — Dashboard
 > Doctor's home screen displaying an overview of today's schedule, assigned patients, and upcoming chair assignments.
 
-![Doctor Dashboard](screenshots/doctor_dashboard.png)
+![Doctor Dashboard](https://i.imgur.com/kpClEuy.png)
 
 ### Doctor Portal — Chair Schedule
 > Dedicated schedule view showing the doctor's assigned dental chairs and patient appointments by date and time.
 
-![Doctor Chair Schedule](screenshots/doctor_chair_schedule.png)
+![Doctor Chair Schedule](https://i.imgur.com/lukwl1K.png)
 
 ### Doctor Portal — Patients
 > List of patients currently assigned to the doctor, with access to relevant patient details.
 
-![Doctor Patients](screenshots/doctor_patients.png)
+![Doctor Patients](https://i.imgur.com/AfOm9PX.png)
 
 ### Admin Portal — Dashboard
 > Platform-wide overview for admins showing key stats: total patients, doctors, appointments, and billing activity.
 
-![Admin Dashboard](screenshots/admin_dashboard.png)
+![Admin Dashboard](https://i.imgur.com/Pkyts97.png)
 
 ### Admin Portal — Appointments
 > Full list of all clinic appointments across all doctors, with status tracking and management controls.
 
-![Admin Appointments](screenshots/admin_appointments.png)
+![Admin Appointments](https://i.imgur.com/gsgizct.png)
 
 ### Admin Portal — Pending Appointment Requests
 > Queue of patient-submitted appointment requests awaiting admin review and scheduling.
 
-![Pending Requests](screenshots/admin_pending_requests.png)
+![Pending Requests](https://i.imgur.com/WnH7PBB.png)
 
 ### Admin Portal — Approving & Scheduling a Request
 > Admin workflow for reviewing a pending appointment request, approving it, and assigning a chair and time slot.
 
-![Approve Appointment](screenshots/admin_approve_appointment.png)
+![Approve Appointment](https://i.imgur.com/3oNdBmG.png)
 
 ### Admin Portal — Patients
 > Admin page listing all registered patients on the platform with their profile and account details.
 
-![Admin Patients](screenshots/admin_patients.png)
+![Admin Patients](https://i.imgur.com/4B1ggAA.png)
 
 ### Admin Portal — Billing
 > Clinic-wide billing management page for tracking all patient billing records, payment statuses, and outstanding balances.
 
-![Admin Billing](screenshots/admin_billing.png)
+![Admin Billing](https://i.imgur.com/ob1K7Oi.png)
 
 ### Admin Portal — Reports & Analytics
 > Analytics dashboard providing admins with visual reports on appointment trends, billing performance, and clinic activity.
 
-![Reports and Analytics](screenshots/admin_reports.png)
+![Reports and Analytics](https://i.imgur.com/FQYLwKR.png)
 
 ### Admin Portal — Staff Management
 > Staff management page where admins can view, add, and manage clinic staff accounts and their roles.
 
-![Staff Management](screenshots/admin_staff.png)
+![Staff Management](https://i.imgur.com/g4I15qJ.png)
 
 ### Admin Portal — Settings
 > Platform settings panel for configuring clinic-level preferences and system options.
 
-![Admin Settings](screenshots/admin_settings.png)
+![Admin Settings](https://i.imgur.com/iJ0WBu9.png)
 
 ---
 

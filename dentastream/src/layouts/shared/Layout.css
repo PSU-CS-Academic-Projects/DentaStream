@@ -1,0 +1,90 @@
+page-root {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.layout-root {
+  --role-accent: #22c55e;
+  --role-accent-text: #022c22;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+  background: #f3f4f6;
+}
+
+.layout-root.patient-theme {
+  --role-accent: #75fbfd;
+  --role-accent-text: #035455;
+}
+
+.layout-root.doctor-theme {
+  --role-accent: #ff00ff;
+  --role-accent-text: #4b004b;
+}
+
+.layout-sidebar {
+  background: #020617;
+  color: #e5e7eb;
+  padding: 1.5rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.layout-brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.layout-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.nav-link {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  color: #9ca3af;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.nav-link:hover {
+  background: #020617;
+  color: #e5e7eb;
+}
+
+.nav-link.active {
+  background: var(--role-accent);
+  color: var(--role-accent-text);
+}
+
+.layout-main {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.layout-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+.layout-header-title {
+  font-weight: 600;
+}
+
+.layout-header-meta {
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+.layout-content {
+  padding: 1.5rem;
+}

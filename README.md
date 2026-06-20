@@ -251,7 +251,7 @@ npm run dev
 
 ## Video Demonstration
 
-* **Video Link:** *(to be added)*
+* **Video Link:** https://drive.google.com/file/d/1M0QEdlEJu1r_WwlUvKuBO5Yd7MfoLnHu/view
 
 ---
 
